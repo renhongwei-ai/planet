@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 全球心情监控 (Global Mood Monitor)
 
-## Getting Started
+这是一个基于 **Next.js** 和 **Three.js** 开发的 3D 全球心情可视化网页应用。
 
-First, run the development server:
+## 🚀 如何运行项目
+
+这些代码需要在电脑的 **终端 (Terminal)** 中运行。
+
+### 第 1 步：打开终端
+在你的 Mac 上：
+1. 按下键盘上的 `Command ⌘` + `Space 空格` 键打开搜索。
+2. 输入 `Terminal` 或 `终端`。
+3. 点击回车打开应用。
+
+### 第 2 步：进入项目文件夹
+将以下命令复制并粘贴到终端中，然后按 **回车** 键：
+
+```bash
+cd /Users/renhongwei/.gemini/antigravity/scratch/global-mood-monitor
+```
+
+### 第 3 步：启动开发服务器
+在终端中输入以下命令并按 **回车**：
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+看到 `Ready in ...` 字样后，说明启动成功。
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+### 第 4 步：在浏览器查看
+打开浏览器（如 Chrome 或 Safari），访问地址：
+[http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ✨ 项目功能
+- **3D 地球展示**：拖拽旋转，滚轮缩放。
+- **实时心情数据**：模拟全球各地的用户心情动态。
+- **情感分析**：
+  - 🟢 **绿色**：积极心情
+  - 🔴 **红色**：消极心情
+  - 🔵 **蓝色**：中性心情
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠 技术栈
+- **Next.js**: 网页框架
+- **Three.js / React Three Fiber**: 3D 渲染引擎
+- **Sentiment**: 情感分析库
